@@ -1,0 +1,196 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.page {
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100%;
+  box-sizing: border-box;
+  background: #fff8ec;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 32px 28px;
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin: 0 0 24px;
+  font-family: 'Baloo 2', cursive;
+  color: #6d4c1c;
+  font-size: 1.6rem;
+}
+
+.auth-card .google-btn-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.auth-card .divider {
+  display: flex;
+  align-items: center;
+  color: #999;
+  font-size: 0.85rem;
+  margin: 16px 0;
+}
+
+.auth-card .divider::before,
+.auth-card .divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.auth-card .divider span {
+  padding: 0 12px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.auth-card label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+  color: #4e2600;
+}
+
+.auth-card input {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: #f57f17;
+}
+
+.auth-card .forgot-link {
+  align-self: flex-end;
+  font-size: 0.85rem;
+  color: #b45309;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.auth-card .forgot-link:hover {
+  text-decoration: underline;
+}
+
+.auth-card .submit-btn {
+  background: linear-gradient(180deg, #f9a825 0%, #e65100 100%);
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.auth-card .submit-btn:hover {
+  opacity: 0.9;
+}
+
+.auth-card .switch-auth {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.auth-card .switch-auth a {
+  color: #e65100;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-card .switch-auth a:hover {
+  text-decoration: underline;
+}
+
+.auth-card .info-text {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.auth-card .error-text {
+  color: #c62828;
+  font-weight: 600;
+}
+
+.field-error {
+  color: #c62828;
+  font-size: 0.78rem;
+  margin: -12px 0 12px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 48px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: #888;
+  padding: 4px;
+}
+
+.password-toggle .material-symbols-outlined {
+  font-size: 1.3rem;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-hint {
+  color: #999;
+  font-size: 0.78rem;
+  margin: -4px 0 12px;
+}

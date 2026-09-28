@@ -1,0 +1,264 @@
+.app-header {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5cm;
+  background: linear-gradient(180deg, #f9a825 0%, #f57f17 60%, #e65100 100%);
+  padding: 16px 60px;
+  min-height: 150px;
+  box-shadow: inset 0 -4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.logo-badge {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-badge img {
+  height: 140px;
+  width: auto;
+  max-width: 200px;
+  object-fit: contain;
+  filter:
+    drop-shadow(0 0 14px rgba(255, 224, 130, 0.85))
+    drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+.header-title {
+  text-align: center;
+}
+
+.header-title h1 {
+  margin: 0;
+  font-family: 'Yatra One', cursive;
+  font-size: 3.6rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  color: #ffdf6b;
+  -webkit-text-stroke: 1px #7a0000;
+  text-shadow:
+    1px 1px 0 #8a1010,
+    2px 2px 0 #8a1010,
+    3px 3px 0 #6b0d0d,
+    4px 4px 0 #5a0a0a,
+    5px 6px 10px rgba(0, 0, 0, 0.45);
+}
+
+.header-title p {
+  margin: 8px 0 0;
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #4e2600;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5), 0 2px 3px rgba(0, 0, 0, 0.25);
+}
+
+.header-nav {
+  position: relative;
+  background: linear-gradient(180deg, #6d4c1c 0%, #4e3413 100%);
+}
+
+.current-page-title {
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ffffff;
+  font-family: 'Baloo 2', cursive;
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a,
+.nav-links li .nav-icon-btn {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0;
+  padding: 14px 20px;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  background: transparent;
+  border: none;
+  outline: none;
+  font: inherit;
+  line-height: normal;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: background-color 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a:focus,
+.nav-links li .nav-icon-btn:hover,
+.nav-links li .nav-icon-btn:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-links .material-symbols-outlined {
+  color: #ffffff;
+  font-size: 1.6rem;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  margin: 8px auto;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 2px;
+}
+
+@media (max-width: 1100px) {
+  .header-top {
+    padding: 14px 40px;
+    gap: 0.8cm;
+    min-height: 130px;
+  }
+
+  .logo-badge img {
+    height: 110px;
+    max-width: 160px;
+  }
+
+  .header-title h1 {
+    font-size: 2rem;
+    letter-spacing: 0;
+  }
+
+  .header-title p {
+    font-size: 1.15rem;
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    padding: 10px 24px;
+    gap: 0.6cm;
+    min-height: 100px;
+  }
+
+  .logo-badge img {
+    height: 90px;
+    max-width: 130px;
+  }
+
+  .header-title h1 {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    -webkit-text-stroke: 0.5px #7a0000;
+    text-shadow:
+      1px 1px 0 #8a1010,
+      2px 2px 0 #6b0d0d,
+      3px 4px 6px rgba(0, 0, 0, 0.4);
+  }
+
+  .header-title p {
+    font-size: 0.95rem;
+  }
+
+  .header-nav {
+    display: flex;
+    align-items: center;
+  }
+
+  .menu-toggle {
+    display: flex;
+    margin: 8px 0 8px 16px;
+  }
+
+  .current-page-title {
+    position: static;
+    transform: none;
+    display: inline-block;
+    margin-left: 14px;
+    color: #ffffff;
+    font-family: 'Baloo 2', cursive;
+    font-weight: 800;
+    font-size: 1.05rem;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    text-align: center;
+    background: linear-gradient(180deg, #6d4c1c 0%, #4e3413 100%);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding-bottom: 36px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li a,
+  .nav-links li .nav-icon-btn {
+    padding: 12px 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
+
+@media (max-width: 480px) {
+  .header-top {
+    padding: 8px 12px;
+    gap: 0.3cm;
+  }
+
+  .logo-badge img {
+    height: 60px;
+    max-width: 90px;
+  }
+
+  .header-title h1 {
+    font-size: 1.3rem;
+    letter-spacing: 0;
+    -webkit-text-stroke: 0.4px #7a0000;
+    text-shadow:
+      1px 1px 0 #8a1010,
+      2px 3px 4px rgba(0, 0, 0, 0.4);
+  }
+
+  .header-title p {
+    font-size: 0.78rem;
+  }
+}

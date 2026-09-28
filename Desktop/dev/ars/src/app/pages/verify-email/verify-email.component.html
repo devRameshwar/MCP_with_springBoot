@@ -1,0 +1,11 @@
+<section class="auth-page">
+  <div class="auth-card">
+    <h2>Email Verification</h2>
+
+    <p *ngIf="loading" class="info-text">Verifying your email...</p>
+    <p *ngIf="!loading && success" class="info-text">{{ message }}</p>
+    <p *ngIf="!loading && !success" class="info-text error-text">{{ message }}</p>
+
+    <p class="switch-auth"><a routerLink="/login">Back to Log In</a></p>
+  </div>
+</section>

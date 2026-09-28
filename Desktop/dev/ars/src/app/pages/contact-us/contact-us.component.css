@@ -1,0 +1,106 @@
+.contact-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  text-align: left;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact-details,
+.contact-form-wrap {
+  flex: 1 1 320px;
+}
+
+.contact-details h3 {
+  font-family: 'Yatra One', cursive;
+  color: #b71c1c;
+  margin: 0 0 16px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4e2600;
+  margin: 12px 0;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4e2600;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.social-link:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  width: 22px;
+  height: 22px;
+  color: #e65100;
+  flex-shrink: 0;
+}
+
+.detail-row .material-symbols-outlined {
+  color: #e65100;
+  font-size: 1.3rem;
+}
+
+.contact-form-wrap form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form-wrap label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+  color: #4e2600;
+}
+
+.contact-form-wrap input,
+.contact-form-wrap textarea {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.contact-form-wrap input:focus,
+.contact-form-wrap textarea:focus {
+  outline: none;
+  border-color: #f57f17;
+}
+
+.contact-form-wrap .submit-btn {
+  background: linear-gradient(180deg, #f9a825 0%, #e65100 100%);
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contact-form-wrap .submit-btn:hover {
+  opacity: 0.9;
+}
+
+.contact-form-wrap .info-text {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.contact-form-wrap .error-text {
+  color: #c62828;
+}

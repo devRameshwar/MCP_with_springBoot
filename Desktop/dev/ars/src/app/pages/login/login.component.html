@@ -1,0 +1,38 @@
+<section class="auth-page">
+  <div class="auth-card">
+    <div id="google-signin-button" class="google-btn-container"></div>
+
+    <div class="divider"><span>or</span></div>
+
+    <form #loginForm="ngForm" (ngSubmit)="onSubmit()">
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" [(ngModel)]="email" required email autocomplete="email" #emailField="ngModel">
+      <p *ngIf="emailField.invalid && emailField.touched" class="field-error">
+        <span *ngIf="emailField.errors?.['required']">Email is required.</span>
+        <span *ngIf="emailField.errors?.['email']">Enter a valid email address.</span>
+      </p>
+
+      <label for="password">Password</label>
+      <div class="password-field">
+        <input [type]="showPassword ? 'text' : 'password'" id="password" name="password" [(ngModel)]="password" required minlength="6" autocomplete="current-password" #passwordField="ngModel">
+        <button type="button" class="password-toggle" (click)="showPassword = !showPassword" [attr.aria-label]="showPassword ? 'Hide password' : 'Show password'">
+          <span class="material-symbols-outlined">{{ showPassword ? 'visibility_off' : 'visibility' }}</span>
+        </button>
+      </div>
+      <p *ngIf="passwordField.invalid && passwordField.touched" class="field-error">
+        <span *ngIf="passwordField.errors?.['required']">Password is required.</span>
+        <span *ngIf="passwordField.errors?.['minlength']">Password must be at least 6 characters.</span>
+      </p>
+
+      <a routerLink="/forgot-password" class="forgot-link">Forgot Password?</a>
+
+      <p *ngIf="errorMessage" class="info-text error-text">{{ errorMessage }}</p>
+
+      <p *ngIf="loginForm.invalid && !errorMessage" class="form-hint">Fill in all fields correctly to continue.</p>
+
+      <button type="submit" class="submit-btn" [disabled]="loginForm.invalid">Log In</button>
+    </form>
+
+    <p class="switch-auth">Don't have an account? <a routerLink="/register">Register</a></p>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+<section class="page admin-page">
+  <p *ngIf="errorMessage" class="error-text">{{ errorMessage }}</p>
+  <p *ngIf="loading">Loading users...</p>
+
+  <table class="admin-table" *ngIf="!loading && users.length">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of users">
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>
+          <select [ngModel]="user.role" (ngModelChange)="onRoleChange(user, $event)">
+            <option value="USER">USER</option>
+            <option value="ADMIN">ADMIN</option>
+          </select>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>

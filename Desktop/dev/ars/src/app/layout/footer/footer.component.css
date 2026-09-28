@@ -1,0 +1,85 @@
+.app-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  background: linear-gradient(180deg, #6d4c1c 0%, #4e3413 100%);
+  color: #ffffff;
+}
+
+.footer-left {
+  text-align: left;
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+.footer-name {
+  font-family: 'Baloo 2', cursive;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+
+.footer-address {
+  font-size: 0.72rem;
+  color: #d7c4a3;
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  font-weight: 800;
+  text-decoration: none;
+  font-family: 'Baloo 2', cursive;
+  font-size: 1rem;
+}
+
+.footer-link .material-symbols-outlined {
+  font-size: 1.2rem;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.footer-social {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-social a {
+  color: #ffffff;
+  display: flex;
+}
+
+.footer-social a:hover {
+  color: #ffd54a;
+}
+
+.footer-social-icon {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 480px) {
+  .app-footer {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer-left {
+    text-align: center;
+  }
+}
